@@ -1,6 +1,6 @@
 {
-  "name": "로또 번호 뽑기",
-  "short_name": "로또 뽑기",
+  "name": "로또&연금",
+  "short_name": "로또&연금",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#ffffff",
